@@ -58,7 +58,7 @@ function ProfilePage() {
     return (
         <DashboardLayout>
             {
-                loading ? <Loader /> : <div className="max-w-6xl mx-auto space-y-4 animate-fade-in-up">
+                loading ? <Loader /> : <div className="mx-auto space-y-4 animate-fade-in-up">
 
                     {/* Profile Header */}
                     <div className="bg-gradient-to-r from-sky-50 via-blue-50 to-indigo-50 border border-slate-200 rounded-2xl p-6 shadow-sm">
